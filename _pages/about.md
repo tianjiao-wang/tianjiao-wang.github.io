@@ -35,7 +35,7 @@ Selected Publications
 
 2. [Comparative Evaluation of Machine Learning Models on a WGAN-GP–Synthesized Large-Scale PTB-XL ECG Dataset](/files/ECG.pdf). **Tianjiao Wang**. *Course Project, CPS 4982: Big Data, Wenzhou-Kean University (Spring 2025).*
 
-3. [Multimodal Deep Learning for Forecasting Antibiotic Resistance Gene Abundance in Complex Environments](/files/BIO4913_Poster.png). Yijia Guo, Shangjiaqi Hao, and **Tianjiao Wang**. *Research Poster, BIO 4913: One Health + AI, Wenzhou-Kean University (2025).* 
+3. [Multimodal Deep Learning for Forecasting Antibiotic Resistance Gene Abundance in Complex Environments](/images/BIO4913 Poster.png). Yijia Guo, Shangjiaqi Hao, and **Tianjiao Wang**. *Research Poster, BIO 4913: One Health + AI, Wenzhou-Kean University (2025).* 
 
 ### Competition Papers
 1. [Text Mining and Quantitative Analysis on A-Share Analyst Reports (Chinese Version)](/files/匿名作品—本科生组—TJJM20260521009376.pdf).**Tianjiao Wang**, Shuyi Shi, Xiaoqing Liu and Yujie Song*. *In Proc. of 2026 National College Student Statistical Modeling Competition*.
